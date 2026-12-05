@@ -1,6 +1,6 @@
 # Exp - 6 STUDENT ONLINE EXAM REGISTRATION SYSTEM
-## Name: Sowmiya R
-## Reg No: 212225040420
+## Name: Sadhana R
+## Reg No: 212225240129
 
 # AIM:
 To design a Student Online Exam Registration System using UML diagrams to represent the system requirements, structure, and behaviour.
